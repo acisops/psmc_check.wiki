@@ -1,4 +1,6 @@
-This page exists to reproduce the discussion from a PR to a previously existing version of this repository regarding a fix to the `pin1at` node in `psmc_check`.
+This page exists to reproduce the discussion from a PR to a previously existing version of this repository regarding a fix to the `pin1at` node in `psmc_check`. Each comment is prepended by the name of the person who wrote it.
+
+@richardjedgar
 
 ACIS Ops please review these changes...
 
