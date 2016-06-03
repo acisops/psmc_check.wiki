@@ -1,8 +1,4 @@
-This page exists to reproduce the discussion from a PR to a previously existing version of this repository regarding a fix to the `pin1at` node in `psmc_check`. Each comment is prepended by the name of the person who wrote it.
-
-@richardjedgar
-
-ACIS Ops please review these changes...
+This page exists to reproduce Dick's notes from his PR to a previously existing version of this repository regarding a fix to the `pin1at` node in `psmc_check`. Each comment is prepended by the name of the person who wrote it.
 
 I've added code to psmc_check.py to make it roll aware.
 
@@ -25,4 +21,15 @@ Before the heater was turned off:
 
 After the heater was turned on:
 ![guifit_5b_2016_102_245days](https://cloud.githubusercontent.com/assets/9807359/14653901/44f36832-0649-11e6-94da-7088f443f4c5.png)
+
+As further "it does what we expect" validation, here are two plots for times with a large negative value of off-nominal rolls. On day 2015:351-352, and again on 2015:353-354, the off-nominal roll angle were -18 and -16 degrees. We expect, since the PSMC is physically on the +Y side of the ISIM, that this will be a hot attitude for the PSMC. Indeed, the currently baselined model underpredicts at these times:
+
+![baseline_1pdeaat_valid](https://cloud.githubusercontent.com/assets/9807359/15026268/96a3de32-120b-11e6-96a4-fb6afdc9b7fc.png)
+
+while the new model proposed here does a much better job of matching the data:
+
+![fit5b_1pdeaat_valid](https://cloud.githubusercontent.com/assets/9807359/15026283/b135ff1e-120b-11e6-9438-e199a310cf36.png)
+
+Other effects (mostly due to refitting the parameters) are responsible for the model improvements after day 2015:361 or so.
+
 
